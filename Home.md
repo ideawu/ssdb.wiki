@@ -1,3 +1,3 @@
 Welcome to the ssdb wiki!
 
-[[Documentation_PHP_API]]
+* [PHP API Documentation](Documentation_PHP_API)
