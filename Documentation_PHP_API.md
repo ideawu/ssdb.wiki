@@ -39,11 +39,13 @@ class SSDB{
         function get($key);
         function del($key);
         function scan($key_start, $key_end, $limit);
+        function rscan($key_start, $key_end, $limit);
         function keys($key_start, $key_end, $limit);
         function zset($name, $item, $score);
         function zget($name, $item);
         function zdel($name, $item);
         function zscan($name, $key_start, $score_start, $score_end, $limit);
+        function zrscan($name, $key_start, $score_start, $score_end, $limit);
         function zkeys($name, $key_start, $score_start, $score_end, $limit);
         function zincr($name, $item, $score);
         function zdecr($name, $item, $score);
@@ -51,6 +53,7 @@ class SSDB{
         function hget($name, $key);
         function hdel($name, $key);
         function hscan($name, $key_start, $key_end, $limit);
+        function hrscan($name, $key_start, $key_end, $limit);
         function hkeys($name, $key_start, $key_end, $limit);
         function hincr($name, $key, $val);
         function hdecr($name, $key, $val);
