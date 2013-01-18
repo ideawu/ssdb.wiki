@@ -33,6 +33,7 @@ class SSDB_Response{
 class SSDB{
         function __construct($host, $port, $timeout_ms=200);
         function close();
+        # kv
         function set($key, $val);
         function incr($key, $val);
         function decr($key, $val);
@@ -41,6 +42,7 @@ class SSDB{
         function scan($key_start, $key_end, $limit);
         function rscan($key_start, $key_end, $limit);
         function keys($key_start, $key_end, $limit);
+        # zset
         function zset($name, $item, $score);
         function zget($name, $item);
         function zdel($name, $item);
@@ -49,6 +51,7 @@ class SSDB{
         function zkeys($name, $key_start, $score_start, $score_end, $limit);
         function zincr($name, $item, $score);
         function zdecr($name, $item, $score);
+        # hashmap
         function hset($name, $key, $val);
         function hget($name, $key);
         function hdel($name, $key);
