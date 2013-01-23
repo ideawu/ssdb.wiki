@@ -10,4 +10,4 @@ byte[] val = ssdb.get("a");
 
 ## API
 
-http://www.ideawu.com/ssdb/java-doc
+http://www.ideawu.com/ssdb/java-doc/
