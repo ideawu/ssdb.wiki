@@ -107,6 +107,6 @@ Scan over zset items with score greater than score_start(not included) and less 
 
 Reverse zset scan
 
-## zkeys name item score_start score_end limit
+## zkeys name key score_start score_end limit
 
 Scan over zset items with score greater than score_start(not included) and less than score_end(not included), returns at more limit items. If item has a score of score_start, it is not returned.
