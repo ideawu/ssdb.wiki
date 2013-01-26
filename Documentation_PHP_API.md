@@ -50,6 +50,7 @@ class SSDB{
         function zscan($name, $key_start, $score_start, $score_end, $limit);
         function zrscan($name, $key_start, $score_start, $score_end, $limit);
         function zkeys($name, $key_start, $score_start, $score_end, $limit);
+        function zlist($name_start, $name_end, $limit);
         function zincr($name, $item, $score);
         function zdecr($name, $item, $score);
         # hashmap
@@ -60,6 +61,7 @@ class SSDB{
         function hscan($name, $key_start, $key_end, $limit);
         function hrscan($name, $key_start, $key_end, $limit);
         function hkeys($name, $key_start, $key_end, $limit);
+        function hlist($name_start, $name_end, $limit);
         function hincr($name, $key, $val);
         function hdecr($name, $key, $val);
 }
