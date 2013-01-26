@@ -7,6 +7,8 @@ Welcome to the ssdb wiki!
   * [Java](wiki/Documentation_Java_API)
   * [Python](wiki/Documentation_Python_API)
   * [Cpy](wiki/Documentation_Cpy_API)
+
 * [SSDB network protocol](wiki/SSDB_protocol)
+* [SSDB commands](wiki/Commands)
 
 # [SSDB 中文文档](http://www.ideawu.net/blog/category/ssdb)
