@@ -11,6 +11,6 @@ Welcome to the ssdb wiki!
 * [SSDB commands](wiki/Commands)
 
 # Tutorials
-* [Storing Collection in SSDB](/wiki/Storing_Collection_in_SSDB)
+* [Storing Collection in SSDB](wiki/Storing_Collection_in_SSDB)
 
 # [SSDB 中文文档](http://www.ideawu.net/blog/category/ssdb)
