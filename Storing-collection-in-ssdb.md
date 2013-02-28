@@ -41,6 +41,6 @@ $ssdb->zset('books_sorted_by_pub_year', $book_key, intval($book['pub_year']));
 
 ```php
 // list 10 books that published after year 1784
-$books = $ssdb->zscan('books_sorted_by_pub_year', '', '1784', '', 10);
+$book_keys = $ssdb->zscan('books_sorted_by_pub_year', '', '1784', '', 10);
+$books = $ssdb->multi_get($book_keys);
 ```
-
