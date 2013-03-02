@@ -2,7 +2,7 @@ Welcome to the ssdb wiki!
 
 # [Pages](wiki/_pages)
 
-* API Docs
+* SSDB Client API Docs
   * [PHP](wiki/Documentation_PHP_API)
   * [Java](wiki/Documentation_Java_API)
   * [Python](wiki/Documentation_Python_API)
