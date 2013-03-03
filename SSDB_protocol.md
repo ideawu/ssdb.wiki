@@ -64,7 +64,7 @@ ok val*
 zset name item score
 ok
 
-zset name item
+zget name item
 ok score
 
 zscan name item score_start score_end limit
