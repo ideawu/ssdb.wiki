@@ -42,6 +42,10 @@ class SSDB{
         function scan($key_start, $key_end, $limit);
         function rscan($key_start, $key_end, $limit);
         function keys($key_start, $key_end, $limit);
+	function multi_set($pairs=array()){
+	function multi_get($keys=array()){
+	function multi_del($keys=array()){
+
         # zset
         function zset($name, $item, $score);
         function zget($name, $item);
@@ -53,6 +57,7 @@ class SSDB{
         function zlist($name_start, $name_end, $limit);
         function zincr($name, $item, $score);
         function zdecr($name, $item, $score);
+
         # hashmap
         function hset($name, $key, $val);
         function hget($name, $key);
