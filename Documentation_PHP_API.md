@@ -5,32 +5,17 @@
 ```php
 <?php
 require_once('SSDB.php');
-$ssdb = new SSDB('127.0.0.1', 8888);
+$ssdb = new SimpleSSDB('127.0.0.1', 8888);
 $resp = $ssdb->set('key', '123');
 $resp = $ssdb->get('key');
-if($resp->ok()){
-        echo $resp->data; // output: 123
-}else if($resp->not_found()){
-        echo 'not found';
-}else{
-        echo 'error';
-}
+echo $resp->data; // output: 123
 ```
 
 ## API
 
 ```php
 <?php
-class SSDB_Response{
-        public $code;
-        public $data = null;
-        public $message; // error message
-
-        function ok();
-        function not_found();
-}
-
-class SSDB{
+class SimpleSSDB{
         function __construct($host, $port, $timeout_ms=200);
         function close();
 
