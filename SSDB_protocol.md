@@ -30,7 +30,7 @@ Empty keys have special meanings in different circuments.
 # Example
 
 ```
-2
+3
 get
 3
 key
