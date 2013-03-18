@@ -11,7 +11,7 @@ Welcome to the ssdb wiki!
     * [Lua ssdb client driver for the ngx_lua](https://github.com/LazyZhu/lua-resty-ssdb)
     * [Yet another ssdb client for Python](https://github.com/ifduyue/pyssdb)
 * [SSDB network protocol](wiki/SSDB_protocol)
-* [SSDB replication hierarchy[(wiki/Replication)
+* [SSDB replication hierarchy](wiki/Replication)
 * [SSDB commands](wiki/Commands)
 
 # Tutorials
