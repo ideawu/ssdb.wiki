@@ -1,4 +1,4 @@
-Welcome to the ssdb wiki!
+Welcome to the SSDB wiki!
 
 # [Pages](wiki/_pages)
 
