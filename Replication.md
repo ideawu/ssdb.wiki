@@ -3,3 +3,7 @@
 ## Master-Slave
 
 ## Master-Master
+
+## Mixed
+
+
