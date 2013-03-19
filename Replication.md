@@ -6,6 +6,8 @@
 
 ## Master-Master
 
+![2](http://www.ideawu.net/test/2.png)
+
 ## Mixed
 
-
+![3](http://www.ideawu.net/test/3.png)
