@@ -38,7 +38,7 @@ replication:
 		port: 8889
 ```
 
-Slave Config:
+Master2 Config:
 ```
 server:
 	ip: 127.0.0.1
