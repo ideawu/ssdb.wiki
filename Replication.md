@@ -49,6 +49,20 @@ replication:
 		port: 8888
 ```
 
-## Mixed(future feature)
+## Mixed
 
 ![3](https://a248.e.akamai.net/camo.github.com/94f3e4a0e0657c34908d4a8f245b9d894b4741d4/687474703a2f2f7777772e6964656177752e6e65742f746573742f332e706e67)
+
+Slave Config:
+```
+server:
+	ip: 127.0.0.1
+	port: 8890
+replication:
+	slaveof:
+		ip: 127.0.0.1
+		port: 8888
+	slaveof:
+		ip: 127.0.0.1
+		port: 8889
+```
