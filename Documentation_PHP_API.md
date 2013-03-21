@@ -8,7 +8,7 @@ require_once('SSDB.php');
 $ssdb = new SimpleSSDB('127.0.0.1', 8888);
 $resp = $ssdb->set('key', '123');
 $resp = $ssdb->get('key');
-echo $resp->data; // output: 123
+echo $resp; // output: 123
 ```
 
 ## API
