@@ -45,6 +45,8 @@ class SimpleSSDB{
 	function keys($key_start, $key_end, $limit);
 
 	function zset($name, $item, $score);
+	// for those applications migrated from Redis
+	function zadd($name, $score, $item);
 	function zget($name, $item);
 	function zexists($key);
 	function zdel($name, $item);
