@@ -4,9 +4,9 @@ SSDB network protocol
 
 ```
 Packet := Block+ '\n'
-Block := Size Data
-Size := literal_integer '\n'
-Data := size_bytes_of_data '\n'
+Block := Size '\n' Data '\n'
+Size := literal_integer
+Data := size_bytes_of_data
 ```
 
 ## Request
