@@ -34,6 +34,7 @@ server:
 	port: 8888
 replication:
 	slaveof:
+		type: mirror
 		ip: 127.0.0.1
 		port: 8889
 ```
@@ -45,6 +46,7 @@ server:
 	port: 8889
 replication:
 	slaveof:
+		type: mirror
 		ip: 127.0.0.1
 		port: 8888
 ```
@@ -61,8 +63,6 @@ server:
 replication:
 	slaveof:
 		ip: 127.0.0.1
+		# or 8889
 		port: 8888
-	slaveof:
-		ip: 127.0.0.1
-		port: 8889
 ```
