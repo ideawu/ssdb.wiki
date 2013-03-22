@@ -7,9 +7,9 @@ Welcome to the SSDB wiki!
   * [Java](wiki/Documentation_Java_API)
   * [Python](wiki/Documentation_Python_API)
   * [Cpy](wiki/Documentation_Cpy_API)
-  * And more client APIs not in this project...
-    * [Lua ssdb client driver for the ngx_lua](https://github.com/LazyZhu/lua-resty-ssdb)
-    * [Yet another ssdb client for Python](https://github.com/ifduyue/pyssdb)
+  * And more client APIs not in this repository...
+    * [(Lua)Lua ssdb client driver for the ngx_lua](https://github.com/LazyZhu/lua-resty-ssdb)
+    * [(Python)Yet another ssdb client for Python](https://github.com/ifduyue/pyssdb)
 * [SSDB Network Protocol](wiki/SSDB_protocol)
 * [SSDB Replication Hierarchy](wiki/Replication)
 * [SSDB Commands](wiki/Commands)
