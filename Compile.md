@@ -1,9 +1,13 @@
-# Linux & Mac OSX
+# Linux and Mac OSX
 
+```
 $ make
+```
 
 # Windows
 
 Cygwin required.
 
+```
 $ make
+```
