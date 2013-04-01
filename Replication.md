@@ -23,7 +23,7 @@ replication:
 		port: 8888
 ```
 
-## Master-Master
+## Master-Master(beta)
 
 ![2](https://a248.e.akamai.net/camo.github.com/8136a7c5b7c95568764260914ae4913d19256851/687474703a2f2f7777772e6964656177752e6e65742f746573742f322e706e67)
 
