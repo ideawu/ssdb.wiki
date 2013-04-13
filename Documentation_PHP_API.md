@@ -9,6 +9,13 @@ $ssdb = new SimpleSSDB('127.0.0.1', 8888);
 $resp = $ssdb->set('key', '123');
 $resp = $ssdb->get('key');
 echo $resp; // output: 123
+
+// batch execution
+$ret = $ssdb->batch()
+	->set('key', '123')
+	->get('key)
+	->exec();
+var_dump($ret);
 ```
 
 ## API
