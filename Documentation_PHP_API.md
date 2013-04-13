@@ -13,7 +13,7 @@ echo $resp; // output: 123
 // batch execution
 $ret = $ssdb->batch()
 	->set('key', '123')
-	->get('key)
+	->get('key')
 	->exec();
 var_dump($ret);
 ```
