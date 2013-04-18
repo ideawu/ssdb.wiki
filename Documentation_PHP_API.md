@@ -35,11 +35,11 @@ class SimpleSSDB{
 	function multi_hsize($keys=array());
 	function multi_zsize($keys=array());
 	function multi_hget($name, $keys=array());
-	function multi_zget($name, $keys=array());
+	function multi_zget($name, $items=array());
 	function multi_hdel($name, $keys=array());
-	function multi_zdel($name, $keys=array());
+	function multi_zdel($name, $items=array());
 	function multi_hset($name, $kvs=array());
-	function multi_zset($name, $kvs=array());
+	function multi_zset($name, $items=array());
 
 	function set($key, $val);
 	function incr($key, $val);
