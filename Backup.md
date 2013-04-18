@@ -10,4 +10,4 @@ backup_dir must not exists, it will be created by ssdb-dump. And there are two f
 
 ## Import
 
-Copy the folder backup_dir to your server, you may want to rename it. Update you ssdb.conf, point work_dir to you backup_dir, then restart ssdb-server.
+Copy the folder backup_dir to your server, you may want to rename it. Update your ssdb.conf, point work_dir to you backup_dir, then restart ssdb-server.
