@@ -35,11 +35,11 @@ class SimpleSSDB{
 	function multi_hsize($keys=array());
 	function multi_zsize($keys=array());
 	function multi_hget($name, $keys=array());
-	function multi_zget($name, $items=array());
+	function multi_zget($name, $keys=array());
 	function multi_hdel($name, $keys=array());
-	function multi_zdel($name, $items=array());
+	function multi_zdel($name, $keys=array());
 	function multi_hset($name, $kvs=array());
-	function multi_zset($name, $items=array());
+	function multi_zset($name, $keys=array());
 
 	function set($key, $val);
 	function incr($key, $val);
@@ -51,17 +51,17 @@ class SimpleSSDB{
 	function rscan($key_start, $key_end, $limit);
 	function keys($key_start, $key_end, $limit);
 
-	function zset($name, $item, $score);
+	function zset($name, $key, $score);
 	// for those applications migrated from Redis
-	function zadd($name, $score, $item);
-	function zget($name, $item);
+	function zadd($name, $score, $key);
+	function zget($name, $key);
 	function zexists($name);
-	function zdel($name, $item);
-	function zscan($name, $item_start, $score_start, $score_end, $limit);
-	function zrscan($name, $item_start, $score_start, $score_end, $limit);
-	function zkeys($name, $item_start, $score_start, $score_end, $limit);
-	function zincr($name, $item, $score);
-	function zdecr($name, $item, $score);
+	function zdel($name, $key);
+	function zscan($name, $key_start, $score_start, $score_end, $limit);
+	function zrscan($name, $key_start, $score_start, $score_end, $limit);
+	function zkeys($name, $key_start, $score_start, $score_end, $limit);
+	function zincr($name, $key, $score);
+	function zdecr($name, $key, $score);
 	function zsize($name);
 	function zlist($name_start, $name_end, $limit);
 
