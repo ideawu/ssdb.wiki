@@ -1,0 +1,28 @@
+```
+$ make
+
+# start master
+$ ./ssdb-server ssdb.conf
+
+# or start as daemon
+$ ./ssdb-server -d ssdb.conf
+
+# start slave
+$ ./ssdb-server ssdb_slave.conf
+
+# ssdb command line
+$ ./tools/ssdb-cli
+```
+
+### Install in /usr/local/ssdb
+
+```
+sudo make install
+```
+
+### Install in a directory other than /usr/local/ssdb
+
+```
+make install PREFIX=/your_direcotry
+```
+
