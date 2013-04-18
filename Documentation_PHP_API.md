@@ -57,9 +57,9 @@ class SimpleSSDB{
 	function zget($name, $item);
 	function zexists($name);
 	function zdel($name, $item);
-	function zscan($name, $key_start, $score_start, $score_end, $limit);
-	function zrscan($name, $key_start, $score_start, $score_end, $limit);
-	function zkeys($name, $key_start, $score_start, $score_end, $limit);
+	function zscan($name, $item_start, $score_start, $score_end, $limit);
+	function zrscan($name, $item_start, $score_start, $score_end, $limit);
+	function zkeys($name, $item_start, $score_start, $score_end, $limit);
 	function zincr($name, $item, $score);
 	function zdecr($name, $item, $score);
 	function zsize($name);
