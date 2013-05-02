@@ -53,7 +53,7 @@ replication:
 
 ### More than 2 masters
 
-Each ssdb instance must be slave of ALL other instances.
+Each ssdb instance must be configured as slave of ALL other instances.
 
 ## Master-Master-Slave(Beta)
 
