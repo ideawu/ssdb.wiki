@@ -51,6 +51,10 @@ replication:
 		port: 8888
 ```
 
+### More than 2 masters
+
+Each ssdb instance must be slave of ALL other instances.
+
 ## Master-Master-Slave(Beta)
 
 ![3](https://a248.e.akamai.net/camo.github.com/94f3e4a0e0657c34908d4a8f245b9d894b4741d4/687474703a2f2f7777772e6964656177752e6e65742f746573742f332e706e67)
