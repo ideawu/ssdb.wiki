@@ -1,6 +1,6 @@
 # SSDB Replication Hirarchy
 
-## Master-Slave
+## Master-Slave(Stable)
 
 ![1](https://a248.e.akamai.net/camo.github.com/fc0c35e046f4c9b22e009615d819efaee7f61647/687474703a2f2f7777772e6964656177752e6e65742f746573742f312e706e67)
 
@@ -23,7 +23,7 @@ replication:
 		port: 8888
 ```
 
-## Master-Master(Experimental)
+## Master-Master(Beta)
 
 ![2](https://a248.e.akamai.net/camo.github.com/8136a7c5b7c95568764260914ae4913d19256851/687474703a2f2f7777772e6964656177752e6e65742f746573742f322e706e67)
 
@@ -51,7 +51,7 @@ replication:
 		port: 8888
 ```
 
-## Mixed(Experimental)
+## Mixed(Beta)
 
 ![3](https://a248.e.akamai.net/camo.github.com/94f3e4a0e0657c34908d4a8f245b9d894b4741d4/687474703a2f2f7777772e6964656177752e6e65742f746573742f332e706e67)
 
