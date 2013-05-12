@@ -1,4 +1,4 @@
-```patch
+```diff
 --- db/dbformat.h.bk 2013-05-02 10:24:46.000000000 +0800
 +++ db/dbformat.h	2013-05-03 17:13:49.000000000 +0800
 @@ -25,10 +25,10 @@ static const int kNumLevels = 7;
