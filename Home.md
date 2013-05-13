@@ -11,6 +11,7 @@ Welcome to the SSDB wiki!
   * And more client APIs not in this repository...
     * [(Lua)Lua ssdb client driver for the ngx_lua](https://github.com/LazyZhu/lua-resty-ssdb)
     * [(Python)Yet another ssdb client for Python](https://github.com/ifduyue/pyssdb)
+    * [(Ruby)Ruby client library for SSDB](https://github.com/bsm/ssdb-rb)
 * [Compile and Install](wiki/Compile_Install)
 * [Backup - Import/Export](wiki/Backup)
 * [SSDB Network Protocol](wiki/SSDB_protocol)
