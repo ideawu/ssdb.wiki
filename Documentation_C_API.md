@@ -1,4 +1,4 @@
-```
+```cpp
 #include "link.h"
 
 Link *link = Link::connect(ip, port);
@@ -18,7 +18,7 @@ while(1){
 
 You can wrap `recv` in a function:
 
-```
+```cpp
 const std::vector<Bytes> *ssdb_recv(Link *link){
 	while(1){
 		const std::vector<Bytes> *resp = link->recv();
@@ -35,7 +35,7 @@ const std::vector<Bytes> *ssdb_recv(Link *link){
 
 So codes above could be more simpler
 
-```
+```cpp
 Link *link = Link::connect(ip, port);
 link->send("get", "a");
 link->flush();
