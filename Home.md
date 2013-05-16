@@ -4,6 +4,7 @@ Welcome to the SSDB wiki!
 
 * SSDB Client API Docs
   * [PHP](wiki/Documentation_PHP_API)
+  * [C/C++](wiki/Documentation_C_API)
   * [Java](wiki/Documentation_Java_API)
   * [Python](wiki/Documentation_Python_API)
   * [Cpy](wiki/Documentation_Cpy_API)
