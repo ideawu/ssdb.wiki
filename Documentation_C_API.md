@@ -1,4 +1,6 @@
 ```
+#include "link.h"
+
 Link *link = Link::connect(ip, port);
 link->send("get", "a");
 link->flush();
