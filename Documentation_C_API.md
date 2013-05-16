@@ -16,7 +16,7 @@ while(1){
 }
 ```
 
-You can wrap recv in functions:
+You can wrap `recv` in a function:
 
 ```
 const std::vector<Bytes> *ssdb_recv(Link *link){
