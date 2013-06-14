@@ -30,8 +30,8 @@ class SimpleSSDB{
 	function multi_get($args=array());
 	function multi_del($keys=array());
 	function multi_exists($keys=array());
-	function multi_hexists($keys=array());
-	function multi_zexists($keys=array());
+	function multi_hexists($name, $keys=array());
+	function multi_zexists($name, $keys=array());
 	function multi_hsize($keys=array());
 	function multi_zsize($keys=array());
 	function multi_hget($name, $keys=array());
@@ -55,7 +55,7 @@ class SimpleSSDB{
 	// for those applications migrated from Redis
 	function zadd($name, $score, $key);
 	function zget($name, $key);
-	function zexists($name);
+	function zexists($name, $key);
 	function zdel($name, $key);
 	function zscan($name, $key_start, $score_start, $score_end, $limit);
 	function zrscan($name, $key_start, $score_start, $score_end, $limit);
@@ -67,7 +67,7 @@ class SimpleSSDB{
 
 	function hset($name, $key, $val);
 	function hget($name, $key);
-	function hexists($name);
+	function hexists($name, $key);
 	function hdel($name, $key);
 	function hscan($name, $key_start, $key_end, $limit);
 	function hrscan($name, $key_start, $key_end, $limit);
