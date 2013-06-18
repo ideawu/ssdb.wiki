@@ -1,4 +1,4 @@
-```
+```shell
 $ make
 
 # start master
@@ -12,6 +12,9 @@ $ ./ssdb-server ssdb_slave.conf
 
 # ssdb command line
 $ ./tools/ssdb-cli
+
+# stop ssdb-server
+$ kill `cat ./var/ssdb.pid`
 ```
 
 ### Install in /usr/local/ssdb
