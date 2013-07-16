@@ -37,7 +37,7 @@ function zget($name, $key);
 function zdel($name, $key);
 ```
 
-### Iterates items
+### List items in KV, hashmap, zset
 
 ```php
 // key-value
@@ -52,7 +52,7 @@ function zrscan($name, $key_start, $score_start, $score_end, $limit);
 // You can simply set $key_start=''
 ```
 
-### Iterates keys, maps and zsets
+### List KVs, hashmaps and zsets
 ```php
 function keys($key_start, $key_end, $limit);
 function hlist($name_start, $name_end, $limit);
