@@ -20,62 +20,79 @@ var_dump($ret);
 
 ## API
 
+### Basic operation
+
 ```php
-<?php
-class SimpleSSDB{
-        function __construct($host, $port, $timeout_ms=200);
-        function close();
+// key-value
+function set($key, $val);
+function get($key);
+function del($key);
+// map(hashmap)
+function hset($name, $key, $val);
+function hget($name, $key);
+function hdel($name, $key);
+// zset
+function zset($name, $key, $score);
+function zget($name, $key);
+function zdel($name, $key);
+```
 
-	function multi_set($kvs=array());
-	function multi_get($args=array());
-	function multi_del($keys=array());
-	function multi_exists($keys=array());
-	function multi_hexists($name, $keys=array());
-	function multi_zexists($name, $keys=array());
-	function multi_hsize($keys=array());
-	function multi_zsize($keys=array());
-	function multi_hget($name, $keys=array());
-	function multi_zget($name, $keys=array());
-	function multi_hdel($name, $keys=array());
-	function multi_zdel($name, $keys=array());
-	function multi_hset($name, $kvs=array());
-	function multi_zset($name, $keys=array());
+### Iterates items
 
-	function set($key, $val);
-	function incr($key, $val);
-	function decr($key, $val);
-	function exists($key);
-	function get($key);
-	function del($key);
-	function scan($key_start, $key_end, $limit);
-	function rscan($key_start, $key_end, $limit);
-	function keys($key_start, $key_end, $limit);
+```php
+// key-value
+function scan($key_start, $key_end, $limit);
+function rscan($key_start, $key_end, $limit);
+// map(hashmap)
+function hscan($name, $key_start, $key_end, $limit);
+function hrscan($name, $key_start, $key_end, $limit);
+// zset
+function zscan($name, $key_start, $score_start, $score_end, $limit);
+function zrscan($name, $key_start, $score_start, $score_end, $limit);
+// You can simply set $key_start=''
+```
 
-	function zset($name, $key, $score);
-	// for those applications migrated from Redis
-	function zadd($name, $score, $key);
-	function zget($name, $key);
-	function zexists($name, $key);
-	function zdel($name, $key);
-	function zscan($name, $key_start, $score_start, $score_end, $limit);
-	function zrscan($name, $key_start, $score_start, $score_end, $limit);
-	function zkeys($name, $key_start, $score_start, $score_end, $limit);
-	function zincr($name, $key, $score);
-	function zdecr($name, $key, $score);
-	function zsize($name);
-	function zlist($name_start, $name_end, $limit);
+### Iterates containers
+```php
+function keys($key_start, $key_end, $limit);
+function hlist($name_start, $name_end, $limit);
+function zlist($name_start, $name_end, $limit);
+```
 
-	function hset($name, $key, $val);
-	function hget($name, $key);
-	function hexists($name, $key);
-	function hdel($name, $key);
-	function hscan($name, $key_start, $key_end, $limit);
-	function hrscan($name, $key_start, $key_end, $limit);
-	function hkeys($name, $key_start, $key_end, $limit);
-	function hincr($name, $key, $val);
-	function hdecr($name, $key, $val);
-	function hsize($name);
-	function hlist($name_start, $name_end, $limit);
-}
+### Other APIs
+
+```php
+function incr($key, $val);
+function decr($key, $val);
+function exists($key);
+
+// for those applications migrated from Redis
+function zadd($name, $score, $key);
+function zexists($name, $key);
+function zkeys($name, $key_start, $score_start, $score_end, $limit);
+function zincr($name, $key, $score);
+function zdecr($name, $key, $score);
+function zsize($name);
+
+function hexists($name, $key);
+function hkeys($name, $key_start, $key_end, $limit);
+function hincr($name, $key, $val);
+function hdecr($name, $key, $val);
+function hsize($name);
+
+function multi_set($kvs=array());
+function multi_get($args=array());
+function multi_del($keys=array());
+function multi_exists($keys=array());
+function multi_hexists($name, $keys=array());
+function multi_zexists($name, $keys=array());
+function multi_hsize($keys=array());
+function multi_zsize($keys=array());
+function multi_hget($name, $keys=array());
+function multi_zget($name, $keys=array());
+function multi_hdel($name, $keys=array());
+function multi_zdel($name, $keys=array());
+function multi_hset($name, $kvs=array());
+function multi_zset($name, $keys=array());
 ```
 
