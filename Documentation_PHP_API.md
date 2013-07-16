@@ -20,7 +20,7 @@ var_dump($ret);
 
 ## API
 
-### Basic operation
+### Basic APIs
 
 ```php
 // key-value
@@ -52,7 +52,7 @@ function zrscan($name, $key_start, $score_start, $score_end, $limit);
 // You can simply set $key_start=''
 ```
 
-### Iterates containers
+### Iterates keys, maps and zsets
 ```php
 function keys($key_start, $key_end, $limit);
 function hlist($name_start, $name_end, $limit);
