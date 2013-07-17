@@ -23,5 +23,6 @@ Welcome to the SSDB wiki!
 
 # Tutorials
 * [Storing Collection in SSDB](wiki/Storing_Collection_in_SSDB)
+* [More ...](http://www.ideawu.com/blog/category/ssdb)
 
 # [SSDB 中文文档](http://www.ideawu.net/blog/category/ssdb)
