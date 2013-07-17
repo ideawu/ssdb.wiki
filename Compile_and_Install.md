@@ -1,4 +1,7 @@
 ```shell
+$ wget --no-check-certificate https://github.com/ideawu/ssdb/archive/master.zip
+$ unzip master
+$ cd ssdb-master
 $ make
 
 # start master
