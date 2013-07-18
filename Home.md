@@ -3,7 +3,7 @@ Welcome to the SSDB wiki!
 # [Pages](wiki/_pages)
 
 * SSDB Client API Docs
-  * [PHP](wiki/Documentation_PHP_API)
+  * [PHP](http://www.ideawu.com/ssdb/docs/php/)
   * [C/C++](wiki/Documentation_C_API)
   * [Java](wiki/Documentation_Java_API)
   * [Python](wiki/Documentation_Python_API)
