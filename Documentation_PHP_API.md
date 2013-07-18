@@ -20,6 +20,8 @@ var_dump($ret);
 
 ## API
 
+All methods(except *exists) returns false on error, so one should use Identical(if($ret === false)) to test the return value.
+
 ### Basic APIs
 
 ```php
