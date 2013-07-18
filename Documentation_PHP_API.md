@@ -55,10 +55,12 @@ function zrscan($name, $key_start, $score_start, $score_end, $limit);
 
 You can simply set
 
+```
 $key_start='': the minimum key
 $key_end='': the maximum key
 $score_start='': the minimum score
 $score_end='': the maximum score
+```
 
 ### List KVs, hashmaps and zsets
 ```php
