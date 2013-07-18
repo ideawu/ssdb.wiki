@@ -62,7 +62,7 @@ $score_start='': the minimum score
 $score_end='': the maximum score
 ```
 
-### List KVs, hashmaps and zsets
+### List KVs, maps(hashmaps) and zsets
 ```php
 function keys($key_start, $key_end, $limit);
 function hlist($name_start, $name_end, $limit);
