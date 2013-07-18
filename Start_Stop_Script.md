@@ -30,4 +30,4 @@ Save codes above into a /etc/init.d/ssdb.sh, then
 $ chmod ugo+x /etc/init.d/ssdb.sh
 ```
 
-Now, SSDB will start on system boot, and stop on system shutdown.
+Now, SSDB will start on system startup, and stop on system shutdown.
