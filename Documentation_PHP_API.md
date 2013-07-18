@@ -55,7 +55,7 @@ function zrscan($name, $key_start, $score_start, $score_end, $limit);
 
 You can simply set
 
-```
+```php
 $key_start='': the minimum key
 $key_end='': the maximum key
 $score_start='': the minimum score
