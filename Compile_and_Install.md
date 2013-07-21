@@ -32,3 +32,4 @@ sudo make install
 make install PREFIX=/your_direcotry
 ```
 
+### [Start and Stop SSDB on system start/stop](wiki/Start_Stop_Script)
