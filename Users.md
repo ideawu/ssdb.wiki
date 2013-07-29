@@ -1,4 +1,4 @@
-Users who are integrating SSDB into their website, project and application.
+Users who are integrating SSDB into their websites, projects and applications.
 
 * http://www.udpwork.com/
   * SSDB worked as a cache server
