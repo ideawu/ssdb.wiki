@@ -1,0 +1,36 @@
+The SSDB configuration is quite simple. The standard template looks like this:
+
+```
+# ssdb-server config
+
+# relative to path of this file, must exist
+work_dir = ./var
+pidfile = ./var/ssdb.pid
+
+server:
+	ip: 127.0.0.1
+	port: 8888
+
+replication:
+	slaveof:
+		# sync|mirror, default is sync
+		#type: sync
+		#ip: 127.0.0.1
+		#port: 8889
+
+logger:
+	level: info
+	output: log.txt
+	rotate:
+		size: 1000000000
+
+leveldb:
+	# in MB
+	cache_size: 500
+	# in KB
+	block_size: 32
+	# in MB
+	write_buffer_size: 64
+	# in MB
+	compaction_speed: 100
+```
