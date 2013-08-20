@@ -35,6 +35,6 @@ leveldb:
 	compaction_speed: 100
 ```
 
-Use one **TAB** to indicate hierarchy, DO NOT try to use any number of SPACES.
+Use one **TAB** to indicate hierarchy, **NEVER use SPACE(S) to indent codes!**
 
 logger.level := trace|debug|info|error
