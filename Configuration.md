@@ -1,6 +1,6 @@
 The SSDB configuration is quite simple. The standard template looks like this:
 
-```
+```txt
 # ssdb-server config
 
 # relative to path of this file, must exist
@@ -34,3 +34,7 @@ leveldb:
 	# in MB
 	compaction_speed: 100
 ```
+
+Use one **TAB** to indicate hierarchy, DO NOT try to use any number of SPACES.
+
+logger.level := trace|debug|info|error
