@@ -14,6 +14,7 @@ Welcome to the SSDB wiki!
     * [(Python)Yet another ssdb client for Python](https://github.com/ifduyue/pyssdb)
     * [(Ruby)Ruby client library for SSDB](https://github.com/bsm/ssdb-rb)
 * [Compile and Install](wiki/Compile_Install)
+* [Configuration](wiki/Configuration)
 * [Start and Stop SSDB on system start/stop](wiki/Start_Stop_Script)
 * [Backup - Import/Export](wiki/Backup)
 * [SSDB Network Protocol](wiki/SSDB_protocol)
