@@ -20,6 +20,7 @@ Welcome to the SSDB wiki!
 * [SSDB Network Protocol](wiki/SSDB_protocol)
 * [SSDB Replication Hierarchy](wiki/Replication)
 * [SSDB Commands](wiki/Commands)
+* [Users](https://github.com/ideawu/ssdb/wiki/Users)
 
 
 # Tutorials
