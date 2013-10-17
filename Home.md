@@ -13,6 +13,7 @@ Welcome to the SSDB wiki!
     * [(Lua)Lua ssdb client driver for the ngx_lua](https://github.com/LazyZhu/lua-resty-ssdb)
     * [(Python)Yet another ssdb client for Python](https://github.com/ifduyue/pyssdb)
     * [(Ruby)Ruby client library for SSDB](https://github.com/bsm/ssdb-rb)
+    * [(Go)ssdb-go by whl739](https://github.com/whl739/ssdb-go)
 * [Compile and Install](wiki/Compile_Install)
 * [Configuration](wiki/Configuration)
 * [Start and Stop SSDB on system start/stop](wiki/Start_Stop_Script)
