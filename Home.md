@@ -2,7 +2,8 @@ Welcome to the SSDB wiki!
 
 # [Pages](wiki/_pages)
 
-* [SSDB Documentation](http://www.ideawu.com/ssdb/docs/)
+## [SSDB Documentation](http://www.ideawu.com/ssdb/docs/)
+
 * SSDB Client API Docs
   * [PHP](http://www.ideawu.com/ssdb/docs/php/)
   * [C++](http://www.ideawu.com/ssdb/docs/cpp/)
