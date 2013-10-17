@@ -2,10 +2,11 @@ Welcome to the SSDB wiki!
 
 # [Pages](wiki/_pages)
 
+* [SSDB Documentation](http://www.ideawu.com/ssdb/docs/)
 * SSDB Client API Docs
   * [PHP](http://www.ideawu.com/ssdb/docs/php/)
-  * [C/C++](wiki/Documentation_C_API)
-  * [Java](wiki/Documentation_Java_API)
+  * [C++](http://www.ideawu.com/ssdb/docs/cpp/)
+  * [Java](http://www.ideawu.com/ssdb/docs/java/)
   * [Python](wiki/Documentation_Python_API)
   * [Cpy](wiki/Documentation_Cpy_API)
   * [nodejs](wiki/Documentation_nodejs_API)
