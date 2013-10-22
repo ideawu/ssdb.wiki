@@ -1,20 +1,30 @@
 ```shell
 #!/bin/sh
 
+ssdb_dir=/usr/local/ssdb
+work_dir=/usr/local/ssdb/var
+
 case "$1" in 
 	'start')
-		/usr/local/ssdb/ssdb-server -d /usr/local/ssdb/ssdb.conf
+		kill `cat ${work_dir}/ssdb.pid`
+		echo "ssdb stopped."
+		sleep 0.5
+		rm -f ${work_dir}/ssdb.pid
+		${ssdb_dir}/ssdb-server -d ${ssdb_dir}/ssdb.conf
 		echo "ssdb started."
 		;;      
 	'stop') 
-		kill `cat /usr/local/ssdb/var/ssdb.pid`
-		echo "ssdb stopped."
-		;;      
-	'restart')
-		kill `cat /usr/local/ssdb/var/ssdb.pid`
+		kill `cat ${work_dir}/ssdb.pid`
 		echo "ssdb stopped."
 		sleep 0.5
-		/usr/local/ssdb/ssdb-server -d /usr/local/ssdb/ssdb.conf
+		rm -f ${work_dir}/ssdb.pid
+		;;      
+	'restart')
+		kill `cat ${work_dir}/ssdb.pid`
+		echo "ssdb stopped."
+		sleep 0.5
+		rm -f ${work_dir}/ssdb.pid
+		${ssdb_dir}/ssdb-server -d ${ssdb_dir}/ssdb.conf
 		echo "ssdb started."
 		;;      
 	*)
