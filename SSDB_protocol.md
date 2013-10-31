@@ -13,16 +13,14 @@ Data := size_bytes_of_data
 
 ```
 Request := Cmd Blocks*
-Cmd := 'get' | 'set' | ...
+Cmd := Block
 ```
 
 # Response
 
 ```
 Response := Status Block*
-Status := 'ok' | ErrorStatus
-ErrorStatus := 'fail' | 'not_found' | 'out_of_range' | 'server_error' | 'client_error'
-ErrorResponse := ErrorStatus ErrorMessage?
+Status := Block
 ```
 
 Empty keys have special meanings in different circuments.
