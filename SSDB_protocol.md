@@ -23,8 +23,6 @@ Response := Status Block*
 Status := Block
 ```
 
-Empty keys have special meanings in different circuments.
-
 # Example
 
 ```
