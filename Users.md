@@ -8,4 +8,4 @@
 
 ![](http://www.ideawu.com/ssdb/img/ssdb-users/udpwork.com.gif)
 
-And more... [Please tell me](http://www.ideawu.com/blog/ssdb)
+And you? [Please tell me now!](http://www.ideawu.com/blog/ssdb)
