@@ -1,11 +1,3 @@
-[![](http://www.ideawu.com/ssdb/img/ssdb-users/wan.360.cn.png)](http://wan.360.cn/)
-
-[![](http://www.ideawu.com/ssdb/img/ssdb-users/gongchang.com.png)](http://www.gongchang.com/)
-
-[![](http://www.ideawu.com/ssdb/img/ssdb-users/demai.com.png)](http://www.demai.com/)
-
-[![](http://www.ideawu.com/ssdb/img/ssdb-users/topgame.com.png)](http://www.topgame.com/)
-
-[![](http://www.ideawu.com/ssdb/img/ssdb-users/udpwork.com.gif)](http://www.udpwork.com/)
+[SSDB Users](http://www.ideawu.com/ssdb/#users)
 
 And you? [Please let me know!](http://www.ideawu.com/blog/ssdb)
