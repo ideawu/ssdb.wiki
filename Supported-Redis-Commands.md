@@ -1,1 +1,0 @@
-Moved to: [http://www.ideawu.com/ssdb/docs/redis-to-ssdb.html](http://www.ideawu.com/ssdb/docs/redis-to-ssdb.html)
