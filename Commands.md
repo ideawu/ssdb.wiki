@@ -1,1 +1,0 @@
-## See [https://github.com/ideawu/ssdb/wiki/Documentation_PHP_API](https://github.com/ideawu/ssdb/wiki/Documentation_PHP_API)
