@@ -25,7 +25,7 @@
 
 * cluster_set_kv_status status
 
-修改节点的状态, 可个性为 0|1, 分别表示 INIT|SERVING.
+修改节点的状态, 可修改为 0|1, 分别表示 INIT|SERVING.
 
 * cluster_migrate_kv_data src_id dst_id num_keys
 
